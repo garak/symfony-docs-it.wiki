@@ -1,0 +1,1 @@
+Welcome to the symfony-docs-it wiki!
