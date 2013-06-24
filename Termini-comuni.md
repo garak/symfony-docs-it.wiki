@@ -1,5 +1,6 @@
 |Inglese          |Traduzione                 |
 |-----------------|---------------------------|
+|asset            |risorsa                    |
 |buffer	          |buffer                     |
 |checkbox         |casella                    |
 |click            |fare clic                  |
