@@ -8,5 +8,5 @@ Per contribuire a questa documentazione:
 * individuare [una pagina ancora da tradurre](https://github.com/garak/symfony-docs-it/issues?direction=desc&labels=&page=1&sort=created&state=open)
 * se non sono rimaste pagine da tradurre, si può verificare se le pagine già tradotte necessitino di essere aggiornate. A tale scopo, vedere l'apposito [script](https://github.com/garak/symfony-docs-it/wiki/script-di-confronto)
 * effettuare la traduzione, seguendo le [linee guida](https://github.com/garak/symfony-docs-it/wiki/Linee-guida-sulla-traduzione)
-* una volta eseguite le traduzioni desiderate, fare una PR (Pull Request) a questo repo. **Attenzione**: non fare la PR su master, ma sull'ultimo ramo stabile (attualmente 2.3)
+* una volta eseguite le traduzioni desiderate, fare una PR (Pull Request) a questo repo. **Attenzione**: non fare la PR su master, ma sul ramo adatto. Il ramo principale è attualmente il 2.3 (LTS), gli atri rami attivi sono 2.4 e 2.5. I rami 2.1 e 2.2 non sono più attivi.
 * dopo che le traduzioni sono state pubblicate, si possono verificare eventuali problemi sulla [pagina degli errori](http://symfony.com/doc/build_errors)
